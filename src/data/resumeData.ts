@@ -1,15 +1,15 @@
 export const resumeData = {
   name: "P Jeevan Prabhath",
   email: "prabhath.jeevan@gmail.com",
-  phone: "+91 9966429688",
+  phone: "+91-7981599688",
   headline: "Technical Lead | Frontend Developer | IoT & SCADA Dashboards | React Ecosystem",
   tagline: "Technical Lead | React Developer | IoT & SCADA | 10+ Years Experience | Industrial Dashboards",
   experienceHeadline: {
-    prefix: "Highly accomplished ",
-    highlight: "Senior Frontend Lead & AI-Native Full-Stack Engineer",
-    suffix: " with 10 years of expertise architecting robust, scalable client-side systems and intelligent applications. Deeply skilled in industrial IoT (IIoT) and SCADA-style HMI dashboards for real-time telemetry, alarms, device monitoring, and fleet operations. Experienced in optimizing development throughput, streamlining front-end workflows, and integrating LLM APIs, RAG pipelines, and vector databases into modern web and mobile apps. Recognized for elite execution speed, modernizing legacy systems, and seamlessly deploying cross-platform architectures that elevate overall software delivery metrics and product performance."
+    prefix: "",
+    highlight: "Full-Stack Developer & Tech Lead",
+    suffix: " with 10+ years of experience building end-to-end web applications, real-time IoT platforms and supervisory dashboards. Specializes in backend engineering with Node.js, Express, TypeScript, PostgreSQL, and Prisma ORM, alongside React-based user experiences. At ORBCOMM, architected and delivered industrial IoT and SCADA-style systems for live telemetry, remote device operations, and fleet telematics, including two-way command workflows, relational data design, and operational tooling. Experienced in designing RESTful APIs, WebSocket-driven systems, resilient services, and scalable data solutions for mission-critical monitoring platforms."
   },
-  summary: "Technical Lead specializing in React-based industrial IoT and SCADA-style operator dashboards. Extensive experience delivering real-time telemetry, asset tracking, geo-fencing, alarm visualization, and high-frequency device data UIs for large-scale M2M platforms.",
+  summary: "Full-Stack Developer & Tech Lead with 10+ years of experience building end-to-end web applications, real-time IoT platforms and supervisory dashboards. Specializes in backend engineering with Node.js, Express, TypeScript, PostgreSQL, and Prisma ORM, alongside React-based user experiences. At ORBCOMM, architected and delivered industrial IoT and SCADA-style systems for live telemetry, remote device operations, and fleet telematics, including two-way command workflows, relational data design, and operational tooling. Experienced in designing RESTful APIs, WebSocket-driven systems, resilient services, and scalable data solutions for mission-critical monitoring platforms.",
   
   skills: {
     frontend: ["ReactJs", "Next.js", "HTML5", "CSS3", "JavaScript", "ES6+", "TypeScript", "Zustand", "Redux Toolkit", "REST APIs Integration", "WebSockets Integration", "JSON", "AJAX", "GraphQL", "Vite", "Eslint", "Nodejs", "Tailwind CSS", "Material UI"],
